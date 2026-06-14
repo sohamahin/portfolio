@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soha Mohammed | Portfolio</title>
+
+<style>
+.contact-container{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+}
+
+.contact-container p{
+    margin-bottom:30px;
+    font-size:1.1rem;
+}
+
+.contact-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.contact-btn{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:15px 25px;
+    text-decoration:none;
+    color:white;
+    background:#1e293b;
+    border-radius:10px;
+    transition:0.3s ease;
+    font-weight:bold;
+}
+
+.contact-btn:hover{
+    transform:translateY(-5px);
+    background:#38bdf8;
+    color:black;
+}
+
+.contact-btn i{
+    font-size:1.3rem;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 10%;
+    z-index:1000;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.profile-img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #38bdf8;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.skills-grid,
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.project-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+}
+
+.project-card a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+
+.toggle{
+    cursor:pointer;
+    background:#38bdf8;
+    color:black;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+}
+
+.light-mode{
+    background:white;
+    color:black;
+}
+
+.light-mode nav,
+.light-mode footer{
+    background:#e5e7eb;
+}
+
+.light-mode .card,
+.light-mode .project-card{
+    background:#f3f4f6;
+}
+</style>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>Portfolio</h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+	<li><a href="#certifications">Certificates</a></li>
+	<li><a href="#internship">Internship</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="toggle" onclick="toggleTheme()">Theme</button>
+</nav>
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <h1>Hi, I'm <span>Soha Mohammed</span></h1>
+
+        <h2>B.Tech CSE Student</h2>
+
+        <p>
+            I am a passionate Computer Science Engineering student
+        with a strong interest in Cloud Computing, DevOps,
+        Kubernetes, and Full-Stack Web Development.
+
+        I enjoy exploring moderntechnologies, and continuously 
+        improving my problem-solving
+        skills. My goal is to become a skilled Software Engineer
+        and contribute to impactful technology solutions
+        </p>
+
+        <a href="assets/resume.pdf" class="btn">
+            Download Resume
+        </a>
+    </div>
+
+    <img src="assets/profile.jpeg"
+         alt="Profile"
+         class="profile-img">
+</section>
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+
+        <p>
+            Hello! I'm Soha Mohammed, a second-year B.Tech
+            Computer Science Engineering student with a passion
+            for technology and innovation.
+        </p>
+
+        <br>
+
+        <p>
+            My interests include Web Development, Cloud
+            Computing, DevOps practices, Containerization,
+            and Kubernetes. I enjoy learning new tools and
+            frameworks while applying them through hands-on
+            projects.
+        </p>
+
+        <br>
+
+        <p>
+            Apart from academics, I actively work on personal
+            projects to strengthen my technical skills and gain
+            practical experience. I believe in continuous
+            learning and enjoy exploring emerging technologies
+            that can solve real-world problems.
+        </p>
+
+        <br>
+
+        <p>
+            Currently, I am focused on improving my skills in
+            software development, cloud technologies, and
+            modern deployment practices while preparing for
+            internships and future career opportunities.
+        </p>
+
+    </div>
+
+</section>
+<section id="skills">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+        <div class="card">Java</div>
+        <div class="card">My SQL</div>
+        <div class="card">C</div>
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Movie Review & Ticket Booking System</h3>
+
+            <p>
+                Developed a full-stack movie ticket booking platform
+                with user authentication, seat booking, showtime
+                management, and movie review functionality.
+            </p>
+
+            <br>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                HTML, CSS, JavaScript, Node.js, MySQL
+            </p>
+
+
+        </div>
+
+        <div class="project-card">
+            <h3>Expense Splitter Web Application</h3>
+
+            <p>
+                Built a Flask-based expense management application
+                featuring user authentication, expense tracking,
+                balance calculation, and SQLite database integration.
+            </p>
+
+            <br>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                Python, Flask, HTML, CSS, SQLite
+            </p>
+
+
+        </div>
+
+    </div>
+
+</section>
+<section id="certifications">
+
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="skills-grid">
+
+        <div class="card">
+            <h3>AI Fundamentals</h3>
+            <p>Microsoft Azure</p>
+            <p>September 2025</p>
+        </div>
+
+        <div class="card">
+            <h3>Java Programming Fundamentals</h3>
+            <p>Infosys Springboard</p>
+            <p>October 2025</p>
+        </div>
+
+        <div class="card">
+            <h3>Introduction to Linux</h3>
+            <p>The Linux Foundation</p>
+            <p>March 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>AI with Machine Learning</h3>
+            <p>Skilligence Edtech</p>
+            <p>March 2026</p>
+        </div>
+
+    </div>
+
+</section>
+<section id="internship">
+
+    <h2 class="section-title">Internship Experience</h2>
+
+    <div class="card">
+
+        <h3>DevOps Engineer Intern</h3>
+
+        <h4>CodeCrux, Hyderabad</h4>
+
+        <p>
+            Working as a DevOps Engineer Intern, gaining hands-on
+            experience with modern DevOps tools, cloud technologies,
+            and deployment workflows.
+        </p>
+
+        <br>
+
+        <ul>
+            <li>Learning and working with Linux-based environments.</li>
+            <li>Understanding CI/CD concepts and deployment pipelines.</li>
+            <li>Working with Git and GitHub for version control.</li>
+            <li>Learning Kubernetes fundamentals and cloud-native practices.</li>
+        </ul>
+
+    </div>
+<section id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+
+        <p>
+            Feel free to connect with me for internships,
+            collaborations, projects, or networking opportunities.
+        </p>
+
+        <div class="contact-buttons">
+
+            <a href="mailto:sozoem3@outlook.com"
+               class="contact-btn">
+
+                <i class="fas fa-envelope"></i>
+                Email Me
+            </a>
+
+            <a href="https://www.linkedin.com/in/soha-mohammed-a691b5350"
+               target="_blank"
+               class="contact-btn">
+
+                <i class="fab fa-linkedin"></i>
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/sohamahin"
+               target="_blank"
+               class="contact-btn">
+
+                <i class="fab fa-github"></i>
+                GitHub
+            </a>
+        </div>
+
+    </div>
+<footer>
+    © 2026 Soha Mohammed | All Rights Reserved
+</footer>
+
+<script>
+function toggleTheme(){
+    document.body.classList.toggle("light-mode");
+}
+</script>
+
+</body>
+</html>
